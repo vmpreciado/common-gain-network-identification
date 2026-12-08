@@ -1,0 +1,3 @@
+split,graphs,zero_converged,final_converged,indefinite_starts,cutoff,exact,false_edge,roc_exact,roc_risk
+calibration,80,3,4,77,1.2831534147262573,0,3,0.0,0.05
+evaluation,80,3,3,77,1.2831534147262573,0,2,0.0,0.0375

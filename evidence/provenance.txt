@@ -1,0 +1,17 @@
+Primary blind protocol and threshold provenance
+
+The frozen design, thresholds, and evaluation summaries are included with the manuscript. SHA-256 identifies the original bytes. The following local modification times were observed in the source research directory in the America/New_York timezone.
+
+2026-12-07 20:22:25 -0500    PROTOCOL.md (included as blind_protocol.md)
+2026-12-07 20:37:27 -0500    calibration.csv
+2026-12-07 20:46:59 -0500    operating_points.csv
+
+Protocol SHA-256: e25d0acd61e99c520da39d5d09da5dea1f843ac198492aa5711ddb3f61e0adfc
+Calibration SHA-256: b38d90eb3d09b5c5c7b54cf9f7727400e08aa6ad206c7af850f2479a1a53830d
+
+These records document the local analysis sequence. There is no externally timestamped preregistration in this package. The stationary, dose-response, schedule, sensitivity, and calibration diagnostics requested in the first-reader reviews are secondary analyses.
+
+The six-bin comparison, joint model-check/false-edge cross-tabulation, and
+all-record witness verification, 1.10 stability-margin sensitivity, working chi-square calibration, full-budget threshold transport and local-radius checks are secondary second-round analyses. They
+were performed after the original primary evaluation. The data generator
+and cutoff for the six-bin comparison are specified in endpoint_grid.py.

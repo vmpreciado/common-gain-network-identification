@@ -1,0 +1,7 @@
+from_span,to_span,metric,difference,lower95,upper95
+20,10,roc_graph,0.0,0.0,0.0
+20,10,roc_edge,0.0,0.0,0.0
+10,5,roc_graph,0.0,0.0,0.0
+10,5,roc_edge,0.0,0.0,0.0
+20,5,roc_graph,0.0,0.0,0.0
+20,5,roc_edge,0.0,0.0,0.0
